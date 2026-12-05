@@ -1,0 +1,24 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:item": {
+    "description": {
+      "identifier": "nocubes:smooth_wand",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:icon": {
+        "textures": {
+          "default": "nocubes_wand"
+        }
+      },
+      "minecraft:display_name": {
+        "value": "NoCubes Smoothing Wand"
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:glint": true,
+      "minecraft:hover_text_color": "aqua"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "resource_pack_name": "NoCubes Bedrock RP",
+  "texture_name": "atlas.items",
+  "textures": {
+    "nocubes_wand": {
+      "textures": "textures/items/nocubes_wand"
+    }
+  }
+}
